@@ -21,11 +21,11 @@
       "cover": "assets/81/cc40a04f-8560-4a99-a1ff-343e9b282ef7.jpg",
       "assets": [
         "articles/assets/81/cc40a04f-8560-4a99-a1ff-343e9b282ef7.jpg",
-        "articles/assets/81/66f10b58-f683-402a-aeca-35abcf6736eb.jpg"
+        "articles/assets/81/cd0323fa-c950-4514-bc51-7606a5457310.jpg"
       ],
       "url": "81/",
       "publishedAt": "2026-12-06T15:10:44.107Z",
-      "revision": "fbb16270-ca57-4a69-928b-5b081450b7a2"
+      "revision": "55ad6842-535c-4f3e-9350-410d538f3c8b"
     },
     {
       "episodeNumber": 86,
@@ -235,7 +235,7 @@
       "action": "publish"
     },
     "81": {
-      "id": "fbb16270-ca57-4a69-928b-5b081450b7a2",
+      "id": "55ad6842-535c-4f3e-9350-410d538f3c8b",
       "action": "publish"
     },
     "86": {
